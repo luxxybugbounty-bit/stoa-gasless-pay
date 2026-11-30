@@ -1,0 +1,6 @@
+.env
+wallet.env
+node_modules/
+signed-auth.json
+*.log
+.DS_Store
